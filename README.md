@@ -35,7 +35,7 @@ Cleancity+/
 ---
 
 
-Example:  
+Screenshots  
 ![Home Page](Images/Hompage.png)  
 
  
