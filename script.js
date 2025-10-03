@@ -146,8 +146,14 @@ if (form) {
     e.preventDefault();
     const category = categoryInput.value;
     const quantity = parseInt(quantityInput.value);
+    const existingCategory = logs.find(log => log.category === category);
+    
+    if (existingCategory) {
+      existingCategory.quantity += quantity
+     } else{
+        logs.push ({category, quantity});
+     }
 
-    logs.push({ category, quantity });
     saveLogs();
     renderLogs();
     updateChart();
