@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <title>Cleancity+</title>
+</head>
+<body >
+
+<style>
+  .recycle-btn{
+    background-color: #03412f;
+    border-radius: 30px;
+  padding: 0.75rem 2rem;
+  }
+
+  .hero-section {
+    background-image: url('Images/noah-buscher-x8ZStukS2PM-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+.hero-title {
+  font-family: 'Oswald', sans-serif; /* if you want Oswald */
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 700;      /* bold */
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+
+
+</style>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-success">
+  <div class="container">
+    <a class="navbar-brand fs-2" href="#">CleanCity+</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="waste.html">Waste Categories</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="recycle.html">Recycling Tracker</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="pledge.html">Pledge</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+      
+
+
+   <section id="Waste" class="min-vh-100 d-flex align-items-center" 
+         style="background: linear-gradient(135deg, #bbdfbb 0%, #e6f5e6 100%);">
+  <div class="container py-5">
+    <div class="row g-4 align-items-center">
+      
+      
+      <div class="col-12 col-md-6">
+        <h1 class="mb-4 mt-5 text-success fw-bold text-center">Waste Categories</h1>
+
+        <div class="accordion" id="accordionExample">
+          
+        
+          <div class="accordion-item shadow-sm rounded-3 mb-3">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button text-dark bg-light fw-semibold" type="button" 
+                      data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                <i class="bi bi-bag-check-fill text-success me-2"></i> Plastic Waste
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body lh-lg">
+                <h5 class="text-success">Disposal Tips:</h5>
+                <ul>
+                  <li>Rinse containers before recycling.</li>
+                  <li>Avoid single-use plastics; switch to reusable bags/bottles.</li>
+                  <li>Keep plastic bags separate — many curbside programs don't accept them.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="accordion-item shadow-sm rounded-3 mb-3">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed bg-light fw-semibold" type="button" 
+                      data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false">
+                <i class="bi bi-leaf-fill text-success me-2"></i> Organic Waste
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body lh-lg">
+                <h5 class="text-success">Disposal Tips:</h5>
+                <ul>
+                  <li>Compost at home or use community compost bins.</li>
+                  <li>Keep organic waste separate from plastics and metals.</li>
+                  <li>Avoid mixing cooked food with compost (it attracts pests).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        
+          <div class="accordion-item shadow-sm rounded-3 mb-3">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed bg-light fw-semibold" type="button" 
+                      data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false">
+                <i class="bi bi-laptop-fill text-success me-2"></i> E-Waste
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body lh-lg">
+                <h5 class="text-success">Disposal Tips:</h5>
+                <ul>
+                  <li>Never throw electronics in regular trash.</li>
+                  <li>Take to certified e-waste recycling centers.</li>
+                  <li>Remove personal data from devices before disposal.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+         
+          <div class="accordion-item shadow-sm rounded-3 mb-3">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed bg-light fw-semibold" type="button" 
+                      data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false">
+                <i class="bi bi-file-text-fill text-success me-2"></i> Paper Waste
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body lh-lg">
+                <h5 class="text-success">Disposal Tips:</h5>
+                <ul>
+                  <li>Flatten cardboard boxes to save space.</li>
+                  <li>Keep paper dry and clean.</li>
+                  <li>Reuse paper for notes before recycling.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="accordion-item shadow-sm rounded-3">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed bg-light fw-semibold" type="button" 
+                      data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false">
+                <i class="bi bi-cup-straw text-success me-2"></i> Glass Waste
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body lh-lg">
+                <h5 class="text-success">Disposal Tips:</h5>
+                <ul>
+                  <li>Rinse bottles before recycling.</li>
+                  <li>Separate glass by color if required.</li>
+                  <li>Don't mix broken glass with regular recycling.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+     
+      <div class="col-12 col-md-6">
+        <div class="bg-white p-4 rounded-4 shadow text-center">
+          <h1 class="display-6 text-success fw-bold mb-3">Did you know?</h1>
+          <img src="Images/protecting the environment-bro.png" 
+               alt="Recycling Illustration" 
+               class="img-fluid mb-3" style="max-height: 220px;">
+          <p id="fact-display" class="lead">Recycling 1 ton of paper saves about 17 trees and 7,000 gallons of water.</p>
+          <button id="fact-button" class="btn btn-success mt-2">Show Another Fact</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  
+
+     
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+     <script src="script.js"></script>
+</body>
+</html>
